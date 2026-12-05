@@ -1,0 +1,648 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#211913" name="theme-color" />
+    <meta
+      content="Atelier Luxopelle S.R.L. — Your Gateway to Global Trade."
+      name="description"
+    />
+    <title>Atelier Luxopelle - Your Gateway to Global Trade</title>
+    <link href="./src/style.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="m-0 bg-paper font-sans text-espresso antialiased">
+    <header
+      class="sticky top-3 z-[100] mb-[-84px] px-5 max-[680px]:top-2 max-[680px]:mb-[-78px] max-[680px]:px-2.5"
+    >
+      <div
+        class="relative mx-auto flex min-h-[68px] w-full max-w-[1240px] items-center justify-between gap-6 rounded-[19px] border border-white/60 bg-[rgba(250,247,241,.91)] px-[18px] py-2.5 shadow-[0_12px_42px_rgba(30,20,12,.13)] backdrop-blur-[18px] transition-all duration-300 max-[680px]:min-h-[62px] max-[680px]:gap-2.5 max-[680px]:rounded-[17px] max-[680px]:px-[13px] max-[680px]:py-2"
+        data-nav-shell=""
+      >
+        <a
+          aria-label="Atelier Luxopelle home"
+          class="inline-flex shrink-0 items-center gap-2.5"
+          href="/"
+        >
+          <span
+            class="grid h-[39px] w-[39px] shrink-0 place-items-center rounded-full border border-leather/60 font-editorial text-sm font-bold tracking-[-.08em] text-leather max-[680px]:h-[35px] max-[680px]:w-[35px] max-[680px]:text-[13px]"
+            >AL</span
+          >
+          <span
+            class="grid text-[10px] leading-[1.06] tracking-[.17em] max-[680px]:text-[9px]"
+            ><strong class="font-bold">ATELIER</strong
+            ><strong class="mt-[3px] font-bold"
+              >LUXOPELLE<span class="pl-0.5 align-top text-[7px]"
+                >®</span
+              ></strong
+            ></span
+          >
+        </a>
+        <nav
+          aria-label="Main navigation"
+          class="hidden min-[681px]:static min-[681px]:mx-auto min-[681px]:flex min-[681px]:items-center min-[681px]:justify-center min-[681px]:gap-[clamp(18px,3vw,38px)] max-[680px]:absolute max-[680px]:left-0 max-[680px]:right-0 max-[680px]:top-[calc(100%+8px)] max-[680px]:z-50 max-[680px]:flex-col max-[680px]:items-stretch max-[680px]:gap-0 max-[680px]:rounded-[17px] max-[680px]:border max-[680px]:border-white/60 max-[680px]:bg-[rgba(250,247,241,.97)] max-[680px]:p-2 max-[680px]:shadow-[0_14px_36px_rgba(30,20,12,.15)] max-[680px]:backdrop-blur-[18px]"
+          id="primary-nav"
+        >
+          <a
+            class="relative py-2 text-[11px] font-semibold text-leather transition-colors after:absolute after:bottom-0.5 after:left-0 after:right-0 after:h-px after:origin-left after:scale-x-100 after:bg-leather after:content-['']"
+            data-en="Home"
+            data-it="Home"
+            href="/"
+            >Home</a
+          >
+          <a
+            class="relative py-2 text-[11px] font-semibold text-espresso/65 transition-colors hover:text-leather after:absolute after:bottom-0.5 after:left-0 after:right-0 after:h-px after:origin-left after:scale-x-0 after:bg-leather after:transition-transform after:duration-300 after:content-[''] hover:after:scale-x-100 max-[680px]:border-b max-[680px]:border-espresso/10 max-[680px]:px-2 max-[680px]:py-[13px] max-[680px]:text-xs max-[680px]:after:hidden"
+            data-en="Collections"
+            data-it="Collezioni"
+            href="#collections"
+            >Collections</a
+          >
+
+          <a
+            class="relative py-2 text-[11px] font-semibold text-espresso/65 transition-colors hover:text-leather after:absolute after:bottom-0.5 after:left-0 after:right-0 after:h-px after:origin-left after:scale-x-0 after:bg-leather after:transition-transform after:duration-300 after:content-[''] hover:after:scale-x-100 max-[680px]:px-2 max-[680px]:py-[13px] max-[680px]:text-xs max-[680px]:after:hidden"
+            data-en="Contact"
+            data-it="Contatti"
+            href="#contact"
+            >Contact</a
+          >
+        </nav>
+        <div
+          class="flex shrink-0 items-center gap-2.5 max-[900px]:gap-2 max-[680px]:gap-[7px]"
+        >
+          <button
+            aria-label="Switch language"
+            aria-pressed="false"
+            class="lang-toggle relative isolate grid h-8 min-h-8 w-[74px] min-w-[74px] grid-cols-2 items-stretch gap-0 overflow-hidden rounded-full border border-[rgba(33,25,19,.14)] bg-[rgba(255,255,255,.78)] p-[3px] text-espresso shadow-[inset_0_1px_2px_rgba(33,25,19,.04)] transition-[border-color,box-shadow,transform] duration-[220ms] hover:border-[rgba(138,82,50,.38)] hover:shadow-[0_4px_12px_rgba(33,25,19,.08),inset_0_1px_2px_rgba(33,25,19,.03)] active:scale-[.96] focus-visible:outline focus-visible:outline-2 focus-visible:outline-cognac focus-visible:outline-offset-[3px]"
+            data-lang-toggle=""
+            type="button"
+          >
+            <span
+              class="lang-segment relative z-10 grid min-w-0 place-items-center font-sans text-[9px] font-bold leading-none tracking-[.045em] text-white transition-colors duration-[220ms]"
+              data-lang-en=""
+              >EN</span
+            >
+            <span
+              class="lang-segment relative z-10 grid min-w-0 place-items-center font-sans text-[9px] font-bold leading-none tracking-[.045em] text-[#87796c] transition-colors duration-[220ms]"
+              data-lang-it=""
+              >IT</span
+            >
+            <span
+              class="pointer-events-none absolute bottom-[3px] left-[3px] top-[3px] z-0 w-[calc(50%-3px)] rounded-full bg-gradient-to-br from-espresso-soft to-espresso shadow-[0_2px_6px_rgba(33,25,19,.2),inset_0_1px_0_rgba(255,255,255,.12)] transition-transform duration-[460ms] ease-[cubic-bezier(.34,1.56,.64,1)]"
+              data-lang-thumb=""
+            ></span>
+          </button>
+          <a
+            class="inline-flex min-h-[39px] items-center justify-center gap-[13px] rounded-full bg-espresso px-[20px] text-xs font-bold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-leather hover:shadow-[0_8px_18px_rgba(33,25,19,.16)] max-[900px]:hidden"
+            href="#contact"
+            ><span data-en="Let’s talk" data-it="Parliamone"
+              >Let’s talk</span
+            ></a
+          >
+          <button
+            aria-controls="primary-nav"
+            aria-expanded="false"
+            aria-label="Open navigation"
+            class="hidden h-9 w-9 cursor-pointer rounded-full border border-line bg-transparent p-[9px] max-[680px]:block group"
+            data-menu-toggle=""
+            type="button"
+          >
+            <span
+              class="my-1 block h-[1.5px] w-full bg-espresso transition-transform duration-300 group-aria-expanded:translate-y-[2.75px] group-aria-expanded:rotate-45"
+            ></span
+            ><span
+              class="my-1 block h-[1.5px] w-full bg-espresso transition-transform duration-300 group-aria-expanded:-translate-y-[2.75px] group-aria-expanded:-rotate-45"
+            ></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- Banner -->
+      <section
+        class="relative isolate flex min-h-[max(760px,100svh)] items-center overflow-hidden bg-espresso text-white max-[680px]:min-h-[max(990px,100svh)]"
+        id="top"
+      >
+        <img
+          alt="Leather embossing machinery working on textured leather"
+          class="absolute inset-0 -z-20 h-full w-full scale-[1.025] animate-hero-settle object-cover object-[center_56%] max-[680px]:object-[61%_center]"
+          src="assets/images/Global Logistics at Sunset.webp"
+        />
+        <div
+          aria-hidden="true"
+          class="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(21,15,11,.95)_0%,rgba(28,20,14,.88)_30%,rgba(34,23,16,.46)_61%,rgba(24,17,12,.18)_100%),linear-gradient(0deg,rgba(20,14,10,.63)_0%,transparent_28%,transparent_78%,rgba(20,14,10,.28)_100%)] max-[680px]:bg-[linear-gradient(90deg,rgba(21,15,11,.92),rgba(28,20,14,.68)_70%,rgba(24,17,12,.48)),linear-gradient(0deg,rgba(20,14,10,.7),transparent_48%)]"
+        ></div>
+        <div
+          class="relative mx-auto flex min-h-[760px] w-[min(1240px,calc(100%-64px))] items-center pt-[130px] pb-[95px] max-[680px]:min-h-[max(790px,100svh)] max-[680px]:w-[min(calc(100%-36px),560px)] max-[680px]:pt-[135px] max-[680px]:pb-[120px]"
+        >
+          <div
+            class="w-[min(720px,68%)] pt-3.5 max-[900px]:w-[min(680px,74%)] max-[680px]:w-full max-[680px]:pt-[15px]"
+          >
+            <p
+              class="flex items-center gap-[11px] text-[9px] font-bold uppercase leading-[1.5] tracking-[.2em] text-cognac max-[680px]:tracking-[.15em] text-[#dfbd97] animate-hero-kicker-enter motion-reduce:animate-none"
+            >
+              <span data-en="Global connections" data-it="Connessioni globali"
+                >Global connections</span
+              >
+            </p>
+            <h1
+              class="mt-[27px] max-w-[740px] font-editorial text-[clamp(4.3rem,8.1vw,7.9rem)] font-medium leading-[.92] tracking-[-.065em] max-[680px]:mt-6 max-[680px]:text-[clamp(3.6rem,16vw,5.4rem)] animate-hero-title-enter motion-reduce:animate-none"
+            >
+              <span
+                class="block"
+                data-en="Your gateway"
+                data-it="La vostra porta"
+                >Your gateway</span
+              ><em
+                class="mt-2 block font-medium italic text-[#d7ad80]"
+                data-en="to global trade."
+                data-it="sul commercio globale."
+                >to global trade.</em
+              >
+            </h1>
+            <p
+              class="mt-[30px] max-w-[545px] text-sm leading-[1.9] text-white/80 max-[680px]:mt-[23px] max-[680px]:max-w-[460px] max-[680px]:text-xs max-[680px]:leading-[1.8] animate-hero-copy-enter motion-reduce:animate-none"
+              data-en="We bring businesses and opportunities together through international trade connecting selected products, specialist machinery and markets with a flexible, relationship-led approach."
+              data-it="Mettiamo in contatto aziende e opportunità attraverso il commercio internazionale, collegando prodotti selezionati, macchinari specializzati e mercati con flessibilità e attenzione alle relazioni."
+            >
+              We bring businesses and opportunities together through
+              international trade connecting selected products, specialist
+              machinery and markets with a flexible, relationship-led approach.
+            </p>
+            <div
+              class="mt-[35px] flex flex-wrap items-center gap-[26px] max-[680px]:mt-[27px] max-[680px]:gap-[18px] animate-hero-actions-enter motion-reduce:animate-none"
+            >
+              <a
+                class="group relative inline-flex min-h-[49px] items-center justify-center gap-5 overflow-hidden rounded-full border border-[#D5BFA8]/70 bg-cream py-0 pl-[23px] pr-[9px] text-xs font-bold tracking-[.02em] text-espresso shadow-[0_3px_10px_rgba(56,39,29,.06)] transition-all duration-500 ease-[cubic-bezier(.22,.61,.36,1)] hover:-translate-y-1 hover:border-espresso hover:bg-espresso hover:text-[#F8F2E9] hover:shadow-[0_12px_28px_rgba(56,39,29,.22)] active:translate-y-0 active:scale-[.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-leather focus-visible:ring-offset-4 focus-visible:ring-offset-paper motion-reduce:transition-none max-[680px]:min-h-[46px] max-[680px]:gap-[15px] max-[680px]:pl-[17px] max-[680px]:text-[9px]"
+                href="#collections"
+              >
+                <span
+                  class="transition-transform duration-500 ease-[cubic-bezier(.22,.61,.36,1)] group-hover:translate-x-[2px]"
+                  data-en="Explore collections"
+                  data-it="Scopri le collezioni"
+                >
+                  Explore collections
+                </span>
+
+                <!-- Animated arrow -->
+                <span
+                  class="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full bg-espresso text-[15px] text-white transition-all duration-500 ease-[cubic-bezier(.22,.61,.36,1)] group-hover:rotate-45 group-hover:bg-[#D5A878] group-hover:text-espresso max-[680px]:h-[29px] max-[680px]:w-[29px] motion-reduce:transition-none"
+                  aria-hidden="true"
+                >
+                  ↗
+                </span>
+              </a>
+
+              <a
+                class="inline-flex items-center gap-3 text-xs font-bold text-white/85 transition-all duration-300 hover:gap-[18px]"
+                href="#about"
+                ><span data-en="Discover Atelier" data-it="Scopri Atelier"
+                  >Discover Atelier</span
+                ><span>↓</span></a
+              >
+            </div>
+          </div>
+
+          <div
+            class="absolute bottom-[42px] left-0 right-0 flex justify-between gap-5 text-[8px] font-bold uppercase tracking-[.17em] text-white/55 max-[680px]:bottom-[26px] max-[680px]:text-[7px] max-[680px]:tracking-[.1em] animate-hero-footer-enter motion-reduce:animate-none"
+          >
+            <span>ATELIER LUXOPELLE S.R.L.</span
+            ><span
+              class="max-[680px]:hidden"
+              data-en="Your Gateway to Global Trade"
+              data-it="La vostra porta d'accesso al commercio globale"
+              >Your Gateway to Global Trade</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Home -->
+      <section
+        id="about"
+        class="relative scroll-mt-24 overflow-hidden bg-[#eee6da] py-[clamp(90px,12vw,155px)]"
+      >
+        <div
+          class="mx-auto w-[min(1240px,calc(100%-64px))] max-[680px]:w-[min(calc(100%-36px),560px)]"
+        >
+          <!-- SECTION LABEL -->
+          <div class="mb-[clamp(45px,7vw,85px)] flex items-center gap-4">
+            <span class="h-px w-10 bg-[#b08056]"></span>
+
+            <span
+              class="font-sans text-[10px] font-bold uppercase tracking-[.22em] text-[#a56e43]"
+              data-en="HOME"
+              data-it="ACCUEIL"
+            >
+              HOME
+            </span>
+
+            <span class="font-sans text-[9px] tracking-[.14em] text-[#a89a8c]">
+              / ATELIER LUXOPELLE
+            </span>
+          </div>
+
+          <!-- EDITORIAL SPLIT -->
+          <div
+            class="grid grid-cols-[minmax(0,.9fr)_1px_minmax(0,1.1fr)] items-stretch gap-[clamp(35px,5.5vw,90px)] max-[900px]:grid-cols-1 max-[900px]:gap-9"
+          >
+            <!-- LEFT: SLOGAN -->
+            <div class="flex flex-col justify-between">
+              <div>
+                <p
+                  class="mb-7 font-sans text-[9px] font-semibold uppercase tracking-[.18em] text-[#a56e43] max-[900px]:mb-5"
+                >
+                  ATELIER LUXOPELLE S.R.L.
+                </p>
+
+                <h2
+                  class="font-editorial text-[clamp(3.5rem,5.6vw,6.3rem)] font-medium leading-[.99] tracking-[-.065em] text-[#38271d] max-[900px]:max-w-[700px] max-[680px]:text-[clamp(3.2rem,13vw,5rem)]"
+                >
+                  <span
+                    class="block"
+                    data-en="Your Gateway to"
+                    data-it="La vostra porta"
+                  >
+                    Your Gateway to
+                  </span>
+
+                  <em class="mt-2 block font-medium italic text-[#a66e43]">
+                    <span
+                      data-en="Global Trade."
+                      data-it="d'accesso al commercio globale."
+                    >
+                      Global Trade.
+                    </span>
+                  </em>
+                </h2>
+              </div>
+
+              <!-- Decorative bottom line -->
+              <div class="mt-16 flex items-center gap-5 max-[900px]:mt-9">
+                <span class="h-px w-16 bg-[#b08056]"></span>
+
+                <span
+                  class="font-sans text-[9px] font-semibold uppercase tracking-[.16em] text-[#8d7763]"
+                >
+                  ATELIER LUXOPELLE
+                </span>
+              </div>
+            </div>
+
+            <!-- VERTICAL DIVIDER -->
+            <div
+              class="w-px bg-[#b99d80]/70 max-[900px]:h-px max-[900px]:w-full"
+              aria-hidden="true"
+            ></div>
+
+            <!-- RIGHT: COMPANY DESCRIPTION -->
+            <div class="flex flex-col justify-center">
+              <!-- First paragraph -->
+              <p
+                class="font-sans text-[clamp(15px,1.25vw,17px)] font-medium leading-[2] text-[#38271d] max-[680px]:text-[14px] max-[680px]:leading-[1.95]"
+                data-en="ATELIER LUXOPELLE SRL brings businesses and opportunities together through international trade. With a diverse portfolio ranging from animal feed ingredients and industrial machinery to other commercial products, we aim to meet the changing demands of businesses across industries."
+                data-it="ATELIER LUXOPELLE SRL mette in contatto aziende e opportunità attraverso il commercio internazionale. Con un portafoglio diversificato che spazia dagli ingredienti per mangimi animali ai macchinari industriali e ad altri prodotti commerciali, puntiamo a soddisfare le esigenze in continua evoluzione delle aziende di diversi settori."
+              >
+                ATELIER LUXOPELLE SRL brings businesses and opportunities
+                together through international trade. With a diverse portfolio
+                ranging from animal feed ingredients and industrial machinery to
+                other commercial products, we aim to meet the changing demands
+                of businesses across industries.
+              </p>
+
+              <!-- Paragraph divider -->
+              <div
+                class="my-[clamp(25px,3vw,38px)] flex items-center gap-4"
+                aria-hidden="true"
+              >
+                <span class="h-px w-12 bg-[#b08056]"></span>
+                <span
+                  class="h-[6px] w-[6px] rotate-45 border border-[#b08056]"
+                ></span>
+                <span class="h-px w-12 bg-[#b08056]"></span>
+              </div>
+
+              <!-- Second paragraph -->
+              <p
+                class="font-sans text-[14px] leading-[2] text-[#796757] max-[680px]:text-[13px] max-[680px]:leading-[1.9]"
+                data-en="Driven by flexibility, professionalism, and a commitment to lasting relationships, we connect markets, facilitate sourcing, and create new opportunities for sustainable business growth."
+                data-it="Guidati da flessibilità, professionalità e attenzione alle relazioni durature, favoriamo i collegamenti tra i mercati, facilitiamo l'approvvigionamento e creiamo nuove opportunità per una crescita aziendale sostenibile."
+              >
+                Driven by flexibility, professionalism, and a commitment to
+                lasting relationships, we connect markets, facilitate sourcing,
+                and create new opportunities for sustainable business growth.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product categories -->
+      <section class="bg-paper py-28 max-[680px]:py-[76px]" id="collections">
+        <div
+          class="mx-auto w-[min(1240px,calc(100%-64px))] max-[680px]:w-[min(calc(100%-36px),560px)]"
+        >
+          <!-- SECTION HEADER -->
+          <div
+            class="mb-[43px] flex items-end justify-between gap-12 max-[900px]:mb-[27px] max-[900px]:flex-col max-[900px]:items-start max-[900px]:gap-[18px] max-[680px]:gap-4 opacity-0 translate-y-7 transition-all duration-700 ease-out motion-reduce:opacity-100 motion-reduce:transform-none"
+            data-reveal="up"
+          >
+            <div class="max-w-[650px]">
+              <h2
+                class="mt-[17px] font-editorial text-[clamp(2.7rem,5vw,4.7rem)] font-medium leading-[1.03] tracking-[-.055em] max-[680px]:text-[clamp(2.5rem,12vw,3.7rem)]"
+                data-en="Products."
+                data-it="Products."
+              >
+                Products.
+              </h2>
+            </div>
+
+            <div
+              class="my-6 h-px w-full max-w-[300px] bg-[#d8cfc4] max-[680px]:my-4"
+              aria-hidden="true"
+            ></div>
+
+            <p
+              class="font-sans mb-1 max-w-[800px] text-sm leading-[2] text-[#796757] max-[900px]:max-w-[600px] max-[680px]:text-[11px]"
+              data-en="Discover our range of products, carefully selected to serve diverse business needs across industries. From animal feed ingredients to industrial machinery, we connect quality products with market opportunities."
+              data-it="Scoprite la nostra gamma di prodotti, selezionati per rispondere alle diverse esigenze aziendali. Dagli ingredienti per mangimi animali ai macchinari industriali, mettiamo in relazione prodotti di qualità e opportunità di mercato."
+            >
+              Discover our range of products, carefully selected to serve
+              diverse business needs across industries. From animal feed
+              ingredients to industrial machinery, we connect quality products
+              with market opportunities.
+            </p>
+          </div>
+
+          <!-- PRODUCT CARDS -->
+          <div
+            class="grid grid-cols-2 gap-[23px] max-[680px]:grid-cols-1 max-[680px]:gap-[15px]"
+          >
+            <!-- ANIMAL FEED INGREDIENTS -->
+            <a
+              class="group flex min-w-0 flex-col overflow-hidden rounded-[22px] border border-[rgba(50,37,27,.12)] bg-white shadow-[0_12px_36px_rgba(39,28,18,.045)] transition-all duration-500 ease-[cubic-bezier(.2,.7,.2,1)] hover:-translate-y-2 hover:border-leather/30 hover:shadow-[0_26px_60px_rgba(39,28,18,.13)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-leather focus-visible:ring-offset-4 focus-visible:ring-offset-paper opacity-0 translate-y-7 motion-reduce:transition-none motion-reduce:transform-none motion-reduce:opacity-100"
+              data-reveal="up"
+              href="animal-feed.html"
+            >
+              <!-- IMAGE -->
+              <div
+                class="relative isolate min-h-[330px] overflow-hidden bg-[#e6dfd3] max-[900px]:min-h-[285px] max-[680px]:min-h-[260px]"
+              >
+                <img
+                  src="assets/images/animal-feed-ingredients.webp"
+                  alt="Animal feed ingredients"
+                  loading="lazy"
+                  class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(.2,.7,.2,1)] group-hover:scale-[1.06] motion-reduce:transition-none motion-reduce:transform-none"
+                />
+
+                <!-- IMAGE OVERLAY -->
+                <div
+                  class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#211913]/30 via-transparent to-[#211913]/5 opacity-70 transition-opacity duration-500 group-hover:opacity-100"
+                ></div>
+
+                <!-- IMAGE LABEL -->
+                <span
+                  class="absolute bottom-5 right-[22px] z-10 rounded-full border border-white/30 bg-[#faf7f1]/80 px-3 py-[9px] text-[8px] font-bold uppercase tracking-[.12em] text-[#2a1d13] backdrop-blur-lg transition-all duration-500 group-hover:-translate-y-1 group-hover:bg-white/95"
+                  data-en="Selected ingredients"
+                  data-it="Ingredienti selezionati"
+                >
+                  Selected ingredients
+                </span>
+              </div>
+
+              <!-- CONTENT -->
+              <div
+                class="flex flex-1 flex-col justify-between px-7 pb-[23px] pt-[25px] max-[680px]:px-[21px] max-[680px]:pb-[18px] max-[680px]:pt-[21px]"
+              >
+                <div>
+                  <p
+                    class="mb-3 text-[8px] font-bold uppercase tracking-[.17em] text-cognac"
+                    data-en="Nutrition · Feed materials"
+                    data-it="Nutrizione · Materie prime per mangimi"
+                  >
+                    Nutrition · Feed materials
+                  </p>
+
+                  <h3
+                    class="mb-10 max-w-[470px] font-editorial text-[clamp(2rem,3.2vw,3.15rem)] font-medium leading-none tracking-[-.055em] max-[680px]:text-[2.45rem]"
+                    data-en="Animal Feed &lt;em class='font-medium text-leather'&gt;Ingredients&lt;/em&gt;"
+                    data-it="Ingredienti per &lt;em class='font-medium text-leather'&gt;mangimi animali&lt;/em&gt;"
+                  >
+                    Animal Feed
+                    <em class="font-medium text-leather">Ingredients</em>
+                  </h3>
+                </div>
+
+                <!-- CTA -->
+                <span
+                  class="flex items-center justify-between border-t border-line pt-[18px] text-[9px] font-bold uppercase tracking-[.12em] text-espresso"
+                >
+                  <span
+                    class="transition-colors duration-300 group-hover:text-leather"
+                    data-en="Explore category"
+                    data-it="Esplora la categoria"
+                  >
+                    Explore category
+                  </span>
+
+                  <span
+                    class="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full bg-espresso text-[15px] text-white transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:bg-leather"
+                  >
+                    ↗
+                  </span>
+                </span>
+              </div>
+            </a>
+
+            <!-- INDUSTRIAL MACHINERY -->
+            <a
+              class="group flex min-w-0 flex-col overflow-hidden rounded-[22px] border border-[rgba(50,37,27,.12)] bg-white shadow-[0_12px_36px_rgba(39,28,18,.045)] transition-all duration-500 ease-[cubic-bezier(.2,.7,.2,1)] hover:-translate-y-2 hover:border-leather/30 hover:shadow-[0_26px_60px_rgba(39,28,18,.13)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-leather focus-visible:ring-offset-4 focus-visible:ring-offset-paper opacity-0 translate-y-7 motion-reduce:transition-none motion-reduce:transform-none motion-reduce:opacity-100"
+              data-reveal="up"
+              data-reveal-delay="120"
+              href="industrial-machinery.html"
+            >
+              <!-- IMAGE -->
+              <div
+                class="relative isolate min-h-[330px] overflow-hidden bg-[#d9d0c3] max-[900px]:min-h-[285px] max-[680px]:min-h-[260px]"
+              >
+                <img
+                  src="assets/images/industrial-machinery.webp"
+                  alt="Industrial leather embossing machinery"
+                  loading="lazy"
+                  class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(.2,.7,.2,1)] group-hover:scale-[1.06] motion-reduce:transition-none motion-reduce:transform-none"
+                />
+
+                <!-- IMAGE OVERLAY -->
+                <div
+                  class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#211913]/30 via-transparent to-[#211913]/5 opacity-70 transition-opacity duration-500 group-hover:opacity-100"
+                ></div>
+
+                <!-- IMAGE LABEL -->
+                <span
+                  class="absolute bottom-5 right-[22px] z-10 rounded-full border border-white/30 bg-[#faf7f1]/80 px-3 py-[9px] text-[8px] font-bold uppercase tracking-[.12em] text-[#2a1d13] backdrop-blur-lg transition-all duration-500 group-hover:-translate-y-1 group-hover:bg-white/95"
+                  data-en="Precision &amp; texture"
+                  data-it="Precisione e texture"
+                >
+                  Precision &amp; texture
+                </span>
+              </div>
+
+              <!-- CONTENT -->
+              <div
+                class="flex flex-1 flex-col justify-between px-7 pb-[23px] pt-[25px] max-[680px]:px-[21px] max-[680px]:pb-[18px] max-[680px]:pt-[21px]"
+              >
+                <div>
+                  <p
+                    class="mb-3 text-[8px] font-bold uppercase tracking-[.17em] text-cognac"
+                    data-en="Leather · Equipment &amp; tooling"
+                    data-it="Pelle · Macchinari e attrezzature"
+                  >
+                    Leather · Equipment &amp; tooling
+                  </p>
+
+                  <h3
+                    class="mb-10 max-w-[300px] font-editorial text-[clamp(2rem,3.2vw,3.15rem)] font-medium leading-none tracking-[-.055em] max-[680px]:text-[2.45rem]"
+                    data-en="Industrial &lt;em class='font-medium text-leather'&gt;Machinery&lt;/em&gt;"
+                    data-it="Macchinari &lt;em class='font-medium text-leather'&gt;industriali&lt;/em&gt;"
+                  >
+                    Industrial
+                    <em class="font-medium text-leather">Machinery</em>
+                  </h3>
+                </div>
+
+                <!-- CTA -->
+                <span
+                  class="flex items-center justify-between border-t border-line pt-[18px] text-[9px] font-bold uppercase tracking-[.12em] text-espresso"
+                >
+                  <span
+                    class="transition-colors duration-300 group-hover:text-leather"
+                    data-en="Explore category"
+                    data-it="Esplora la categoria"
+                  >
+                    Explore category
+                  </span>
+
+                  <span
+                    class="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full bg-espresso text-[15px] text-white transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:bg-leather"
+                  >
+                    ↗
+                  </span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="bg-[#eee5d9] py-28 max-[680px]:py-[76px]" id="contact">
+        <div
+          class="mx-auto grid w-[min(1240px,calc(100%-64px))] grid-cols-[1.1fr_.9fr] gap-[60px] rounded-3xl border border-[rgba(55,39,26,.12)] bg-paper p-[clamp(30px,6vw,76px)] shadow-[0_22px_60px_rgba(54,39,26,.06)] max-[680px]:w-[min(calc(100%-36px),560px)] max-[680px]:grid-cols-1 max-[680px]:gap-[35px] max-[680px]:rounded-[19px] max-[680px]:px-[23px] max-[680px]:py-7 opacity-0 translate-y-7 transition-all duration-700 ease-out motion-reduce:opacity-100 motion-reduce:transform-none"
+          data-reveal="up"
+        >
+          <div>
+            <h2
+              class="mt-[17px] font-editorial text-[clamp(2.7rem,5vw,4.7rem)] font-medium leading-[1.03] tracking-[-.055em] max-[680px]:text-[clamp(2.5rem,12vw,3.7rem)]"
+              data-en="Contact &lt;em class='font-medium text-leather'&gt;Us&lt;/em&gt;"
+              data-it="Contatctez &lt;em class='font-medium text-leather'&gt;Nouz&lt;/em&gt;"
+            >
+              Contact <em class="font-medium text-leather">Us</em>
+            </h2>
+            <p
+              class="mt-5 mb-[27px] max-w-[420px] text-sm leading-[1.85] text-muted"
+              data-en="Talk to our team about products, machinery or sourcing opportunities."
+              data-it="Contattate il nostro team per informazioni su prodotti, macchinari o opportunità di approvvigionamento."
+            >
+              Talk to our team about products, machinery or sourcing
+              opportunities.
+            </p>
+            <!-- <a
+              class="inline-flex min-h-[49px] items-center justify-center gap-6 overflow-hidden rounded-full bg-espresso py-0 pl-[23px] pr-5 text-[10px] font-bold tracking-[.02em] text-white transition-all duration-300 hover:-translate-y-[3px] hover:bg-leather hover:shadow-[0_12px_28px_rgba(0,0,0,.18)]"
+              href="mailto:atelierluxopelle@gmail.com"
+              ><span data-en="Email our team" data-it="Scrivi al nostro team"
+                >Email our team</span
+              ><span
+                class="grid h-[27px] w-[27px] place-items-center rounded-full bg-white/15 text-sm"
+                >↗</span
+              ></a
+            > -->
+          </div>
+          <div
+            class="grid grid-cols-2 content-center gap-x-[30px] gap-y-[27px] border-l border-line pl-[35px] max-[680px]:gap-x-[18px] max-[680px]:gap-y-[23px] max-[680px]:border-l-0 max-[680px]:border-t max-[680px]:pt-[25px] max-[680px]:pl-0"
+          >
+            <div>
+              <span
+                class="text-[11px] font-bold uppercase tracking-[.16em] text-cognac"
+                data-en="Address"
+                data-it="Adresse"
+                >Address</span
+              >
+              <p class="mt-[8px] text-xs leading-[1.8] text-espresso/75">
+                Via Lazio, 2<br />Santa Croce sull’Arno (PI), Italy
+              </p>
+            </div>
+            <div>
+              <span
+                class="text-[11px] font-bold uppercase tracking-[.16em] text-cognac"
+                data-en="Email"
+                data-it="Email"
+                >Email</span
+              ><a
+                class="mt-[8px] block break-all text-xs leading-[1.8] text-espresso/75 hover:text-leather hover:underline hover:underline-offset-[3px]"
+                href="mailto:atelierluxopelle@gmail.com"
+                >atelierluxopelle@gmail.com</a
+              >
+            </div>
+            <div>
+              <span
+                class="text-[11px] font-bold uppercase tracking-[.16em] text-cognac"
+                data-en="Telephone"
+                data-it="Téléphone"
+                >Telephone</span
+              >
+              <p class="mt-[8px] text-xs leading-[1.8] text-espresso/75">
+                P. IVA: 05478290280
+              </p>
+            </div>
+            <div>
+              <span
+                class="text-[11px] font-bold uppercase tracking-[.16em] text-cognac"
+                data-en="Google Maps"
+                data-it="Google Maps"
+                >Google Maps</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-espresso text-white">
+      <div
+        class="mx-auto flex min-h-28 w-[min(1240px,calc(100%-64px))] items-center justify-between gap-6 max-[680px]:w-[min(calc(100%-36px),560px)] max-[680px]:min-h-[145px] max-[680px]:flex-col max-[680px]:items-start max-[680px]:justify-center max-[680px]:gap-2.5 max-[680px]:py-[25px]"
+      >
+        <a class="text-[11px] font-bold tracking-[.2em]" href="/"
+          >ATELIER <span class="text-[#d7ad80]">LUXOPELLE</span
+          ><sup class="text-[7px]">®</sup></a
+        >
+        <p
+          class="m-0 font-editorial text-[15px] text-white/60 max-[680px]:text-sm"
+          data-en="Your Gateway to Global Trade."
+          data-it="La vostra porta d'accesso al commercio globale."
+        >
+          Your Gateway to Global Trade.
+        </p>
+        <span
+          class="text-[8px] uppercase tracking-[.12em] text-white/40 max-[680px]:text-[7px]"
+          >© <span id="year"></span> ATELIER LUXOPELLE S.R.L.</span
+        >
+      </div>
+    </footer>
+    <script src="assets/js/main.js" type="module"></script>
+  </body>
+</html>
