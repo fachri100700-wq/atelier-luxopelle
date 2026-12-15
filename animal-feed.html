@@ -16,6 +16,140 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap"
       rel="stylesheet"
     />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        /* Colors */
+        --color-espresso: #211913;
+        --color-espresso-soft: #38291f;
+        --color-leather: #8a5232;
+        --color-cognac: #b8794f;
+        --color-brass: #c49b66;
+        --color-cream: #f5f0e8;
+        --color-paper: #fbf8f2;
+        --color-sand: #e8ded0;
+        --color-muted: #81766a;
+        --color-line: rgba(45, 34, 25, 0.13);
+        --color-ink: #211913;
+        --color-forest: #38291f;
+        --color-moss: #81766a;
+        --color-sage: #eee5d9;
+
+        /* Fonts */
+        --font-sans: "DM Sans", Arial, sans-serif;
+        --font-editorial: "Playfair Display", Georgia, serif;
+        --font-display: "Playfair Display", Georgia, serif;
+
+        /* Shadows */
+        --shadow-editorial: 0 24px 70px rgba(33, 25, 19, 0.12);
+
+        /* Animations */
+        --animate-hero-settle: hero-settle 1.2s cubic-bezier(0.2, 0.7, 0.2, 1)
+          both;
+        --animate-banner-copy-enter: banner-copy-enter 0.85s
+          cubic-bezier(0.2, 0.7, 0.2, 1) 0.12s both;
+        --animate-hero-kicker-enter: hero-kicker-enter 0.65s
+          cubic-bezier(0.2, 0.7, 0.2, 1) 0.18s both;
+        --animate-hero-title-enter: hero-title-enter 0.95s
+          cubic-bezier(0.2, 0.7, 0.2, 1) 0.28s both;
+        --animate-hero-copy-enter: hero-copy-enter 0.75s
+          cubic-bezier(0.2, 0.7, 0.2, 1) 0.48s both;
+        --animate-hero-actions-enter: hero-actions-enter 0.75s
+          cubic-bezier(0.2, 0.7, 0.2, 1) 0.62s both;
+        --animate-hero-footer-enter: hero-footer-enter 0.65s
+          cubic-bezier(0.2, 0.7, 0.2, 1) 0.78s both;
+        --animate-scroll-line: scroll-line 1.8s ease-in-out infinite;
+      }
+
+      @keyframes hero-settle {
+        from {
+          transform: scale(1.08);
+          filter: brightness(0.8);
+        }
+        to {
+          transform: scale(1.025);
+          filter: brightness(1);
+        }
+      }
+
+      @keyframes banner-copy-enter {
+        0% {
+          opacity: 0;
+          transform: translate3d(0, 24px, 0);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+
+      @keyframes hero-kicker-enter {
+        0% {
+          opacity: 0;
+          transform: translate3d(0, 14px, 0);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+
+      @keyframes hero-title-enter {
+        0% {
+          opacity: 0;
+          transform: translate3d(0, 32px, 0);
+          filter: blur(5px);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+          filter: blur(0);
+        }
+      }
+
+      @keyframes hero-copy-enter {
+        0% {
+          opacity: 0;
+          transform: translate3d(0, 20px, 0);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+
+      @keyframes hero-actions-enter {
+        0% {
+          opacity: 0;
+          transform: translate3d(0, 18px, 0);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+
+      @keyframes hero-footer-enter {
+        0% {
+          opacity: 0;
+          transform: translate3d(0, 8px, 0);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+
+      @keyframes scroll-line {
+        0% {
+          top: -100%;
+        }
+        55%,
+        100% {
+          top: 100%;
+        }
+      }
+    </style>
   </head>
   <body class="m-0 bg-paper font-sans text-espresso antialiased">
     <header
